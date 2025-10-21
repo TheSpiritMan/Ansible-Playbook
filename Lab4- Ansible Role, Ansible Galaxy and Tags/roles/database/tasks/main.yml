@@ -1,0 +1,4 @@
+---
+# tasks file for roles/database
+- import_tasks: install_mysql-server.yml
+- import_tasks: remove_mysql-server.yml

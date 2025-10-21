@@ -1,0 +1,4 @@
+---
+# tasks file for roles/apache2
+- import_tasks: install_apache2.yml
+- import_tasks: remove_apache2.yml
